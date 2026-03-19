@@ -1,0 +1,7 @@
+{
+  "slug": "deadenv-action",
+  "name": "deadenv-action",
+  "tagline": "GitHub Action wrapper that fails CI when env drift is detected.",
+  "stack": "node",
+  "generated_at": "2026-03-19 07:21 UTC"
+}

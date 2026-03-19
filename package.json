@@ -1,0 +1,7 @@
+{
+  "name": "deadenv-action",
+  "version": "0.1.0",
+  "private": false,
+  "description": "GitHub Action wrapper that fails CI when env drift is detected.",
+  "license": "MIT"
+}
